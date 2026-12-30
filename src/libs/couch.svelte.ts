@@ -159,6 +159,8 @@ function msg2View(msg: Message): MessageView {
   let html: Node[] = [];
   if (msg.message) {
     html = formatMsg(msg.message);
+  } else if (msg.notice) {
+    html = formatMsg(msg.notice);
   } else if (msg.topic) {
     const el = document.createTextNode(msg.topic);
     html = [el];

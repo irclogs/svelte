@@ -15,6 +15,7 @@ export type Message = {
   sender: string;
   channel: string;
   message?: string;
+  notice?: string;
   topic?: string;
   _id: string;
 };
